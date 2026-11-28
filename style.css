@@ -46,7 +46,7 @@ h1 em { font-style: normal; color: var(--tongue); }
 .btn.ghost:hover { border-color: var(--bone); background: transparent; }
 .btn svg { width: 20px; height: 20px; fill: currentColor; }
 .status { font: 400 .9375rem/1.4 var(--mono); color: var(--muted); }
-.status b { color: var(--bad); font-weight: 500; }
+.status b { color: var(--ok); font-weight: 500; }
 .mascot { position: absolute; top: 76px; right: 0; width: min(42vw, 500px); margin: 0; pointer-events: none;
   -webkit-mask-image: linear-gradient(to bottom, transparent, #000 7%, #000 78%, transparent 99%); mask-image: linear-gradient(to bottom, transparent, #000 7%, #000 78%, transparent 99%); }
 .mascot svg { display: block; width: 100%; height: auto; }
